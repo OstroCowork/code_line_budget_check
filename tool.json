@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "type": "tools",
+  "slug": "code_line_budget_check",
+  "displayName": "SOLID File Line Budget Scanner",
+  "version": "1.0.0",
+  "category": "quality",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Scans a workspace directory for TypeScript/JavaScript source files exceeding a target line budget.",
+  "runnerType": "script",
+  "mode": "read_only",
+  "parametersSchema": {
+    "type": "object",
+    "properties": {
+      "maxLines": {
+        "type": "number",
+        "description": "Line threshold to report (default 250)."
+      }
+    },
+    "required": []
+  },
+  "entry": "handler.js",
+  "permissions": [
+    "fs.workspace"
+  ],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/code_line_budget_check#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/code_line_budget_check/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/code_line_budget_check.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/code_line_budget_check"
+  }
+}
